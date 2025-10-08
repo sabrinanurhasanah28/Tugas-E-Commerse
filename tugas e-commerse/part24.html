@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Config and Customization</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Warna Oranye untuk Teks
+                        dynamicTextOrange: '#FF7F00', 
+                        // Warna Border Oranye Kemerahan/Emas (yang Anda minta)
+                        dynamicBorderYellow: '#FFC107', 
+                    },
+                    borderRadius: {
+                        'full-capsule': '9999px',
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Latar belakang halaman sekarang hitam */
+        body {
+            background-color: black; 
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding-top: 50px; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-black border border-dynamicBorderYellow p-3 px-6 rounded-full-capsule">
+        <h1 class="text-dynamicTextOrange text-2xl font-bold whitespace-nowrap">Width: 455</h1>
+    </div>
+
+    <script>
+        // Skrip di sini tidak lagi melakukan pembaruan lebar browser dinamis
+    </script>
+</body>
+</html>

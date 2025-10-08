@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Layout & position</title>
+</head>
+<body>
+    
+    <!-- Positioning -->
+    
+    <!-- Contoh 1: Relative Parent dan Absolute Child (bottom-right) -->
+    <div class="relative w-1/2 h-48 bg-red-200">
+        <p>Parent Element</p>
+        <div class="absolute bottom-0 right-0 bg-red-500">
+            <p>Absolute Child</p>
+        </div>
+    </div>
+    
+    <!-- Top left corner -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute left-0 top-0 h-16 w-16 bg-yellow-300"></div>
+    </div>
+    
+    <!-- Top right corner -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute right-0 top-0 h-16 w-16 bg-yellow-300"></div>
+    </div>
+    
+    <!-- Bottom left corner -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute left-0 bottom-0 h-16 w-16 bg-yellow-300"></div>
+    </div>
+    
+    <!-- Bottom right corner -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute right-0 bottom-0 h-16 w-16 bg-yellow-300"></div>
+    </div>
+
+    <!-- Span top edge -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute inset-x-0 top-0 h-16 bg-yellow-300"></div>
+    </div>
+
+    <!-- Span left edge -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute inset-y-0 left-0 w-16 bg-yellow-300"></div>
+    </div>
+    
+    <!-- Span right edge -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute inset-y-0 right-0 w-16 bg-yellow-300"></div>
+    </div>
+
+    <!-- Span bottom edge -->
+    <div class="relative h-32 w-32 bg-yellow-100">
+        <div class="absolute inset-x-0 bottom-0 h-16 bg-yellow-300"></div>
+    </div>
+
+    <!-- Display Classes -->
+    <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic 
+        <span class="inline font-bold">This is inline</span> reprehenderit maiores 
+        quasi dignissimos quae dolore ut eum fugiat? Pariatur nisi perspiciatis 
+        <span class="inline-block font-bold">This is inline block</span> 
+        repellendus minus inventore aperiam delectus quibusdam eaque 
+        <span class="block font-bold">This is block</span> atque in esse ab 
+        necessitatibus rem nulla voluptas illo vitae eos officia corporis debitis, 
+        <span class="hidden font-bold">This is hidden</span> natus quo eveniet id 
+        qui! Recusandae est officiis assumenda culpa quas ratione inventore? 
+        Obcaecati et corporis itaque nemo.
+    </div>
+    
+    <!-- Z-Index -->
+    <div class="relative h-36">
+        <div class="absolute left-10 w-24 h-24 bg-blue-300 z-40">1</div>
+        <div class="absolute w-24 left-20 h-24 bg-blue-400">2</div>
+        <div class="absolute w-24 left-40 h-24 bg-blue-500 z-10">3</div>
+        <div class="absolute w-24 left-60 h-24 bg-blue-600 z-20">4</div>
+        <div class="absolute w-24 left-80 h-24 bg-blue-700 z-30">5</div>
+    </div>
+    
+    <!-- Floats -->
+    <div class="w-1/2">
+        <img class="h-48 w-48 float-left" src="img1.jpg" alt="" />
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur facere modi nam, tempora sed error libero autem quos asperiores laudantium est consequatur consectetur non quidem perspiciatis reprehenderit aut magni facilis.</p>
+    </div>
+    
+    <!-- Position Classes -->
+    <p>static: position: static;</p>
+    <p>fixed: position: fixed;</p>
+    <p>absolute: position: absolute;</p>
+    <p>relative: position: relative;</p>
+    <p>sticky: position: sticky;</p>
+    
+    <!-- Display Classes -->
+    <p>block: display: block;</p>
+
+</body>
+</html>

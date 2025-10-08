@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform & Transition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    // Contoh: Jika ada perubahan pada durasi transisi (meskipun 'duration-1000' sudah default 1000ms)
+                    transitionDuration: {
+                        '2000': '2000ms',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="p-10">
+
+    <h2 class="text-xl font-bold mb-4">1. No Transition</h2>
+    <button class="px-8 py-2 m-24 text-white bg-blue-500 rounded hover:bg-blue-700">
+        Click me
+    </button>
+    <hr class="my-8">
+
+    <h2 class="text-xl font-bold mb-4">2. Transition & Opacity</h2>
+    <button class="px-8 py-2 m-24 text-white bg-blue-500 rounded 
+                   hover:bg-blue-700 hover:opacity-20 transition duration-1000">
+        Click me
+    </button>
+    <hr class="my-8">
+
+    <h2 class="text-xl font-bold mb-4">3. Transition & Transform (Rotate)</h2>
+    <button class="px-8 py-2 m-24 text-white bg-blue-500 rounded 
+                   hover:bg-blue-700 hover:rotate-12 transition-transform duration-1000">
+        Click me
+    </button>
+    <hr class="my-8">
+
+    <h2 class="text-xl font-bold mb-4">4. Image Transition & Multiple Transforms</h2>
+    <img 
+        src="Capture.PNG" 
+        alt="Placeholder Image" 
+        class="w-48 transition duration-1000 
+               hover:rotate-180 hover:scale-75 hover:skew-x-12 
+               transform"
+    />
+    <hr class="my-8">
+
+    <h2 class="text-xl font-bold mb-4">5. Transition Property Notes (Non-Fungsional Code Snippet)</h2>
+    <p class="font-mono text-sm bg-gray-100 p-4 rounded">
+        transition-none <br>
+        transition-property: none; <br>
+        <br>
+        transition-all <br>
+    </p>
+
+</body>
+</html>
